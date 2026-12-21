@@ -1,19 +1,28 @@
-# One Line From a Houseplant That Has Given Up
+# Houseplant Knows Too Much
 
-[![make.fun bounty](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
-[![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/TonyTCFu/houseplant-knows-too-much/rank.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
-[![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/TonyTCFu/houseplant-knows-too-much/reward.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22)
+![Competition](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22.svg)
+![Rank](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/TonyTCFu/houseplant-knows-too-much/rank.svg)
+![Reward](https://make.fun/badge/u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22/TonyTCFu/houseplant-knows-too-much/reward.svg)
 
-Entry:
+A one-line entry from a houseplant that has seen too much — fake ferns,
+2:47 a.m. apology rehearsals, and a spider taking notes.
 
-> Day 19, Kevin: fake fern watered twice. I told the spider you rehearse apologies at 2:47 a.m. She's spelling yours.
+## Entry
 
-Run it:
+Day 19, Kevin: fake fern watered twice. I told the spider you rehearse apologies at 2:47 a.m. She's spelling yours.
 
-```sh
+The entry is 115 of 160 allowed characters. `main.ts` validates that it is
+non-empty, single-line, and within the limit before writing it out.
+
+## Run
+
+```bash
 node main.ts
 ```
 
-Writes the entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (or `output/entry.txt` beside the file).
+This writes the entry to `output/entry.txt`. To choose a different output
+directory, set `MAKEFUN_OUTPUT_DIR`:
 
-Built for [make.fun](https://make.fun) bounties — referral code `88s07mmv`.
+```bash
+MAKEFUN_OUTPUT_DIR=/tmp/plant-out node main.ts
+```
